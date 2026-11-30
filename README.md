@@ -10,7 +10,7 @@ The goal of this project is to transform raw accident data into meaningful visua
 
 ## Dashboard Preview
 
-([Road Accident Dashboard](ROAD_ACCIDENT_DASHBOARD.png)
+![image_alt](https://github.com/Nikkmr/ROAD-ACCIDENT-ANALYSIS/blob/b0a0aef5d9a6661d4aa8738c6fe4a1e3eb0d8745/ROAD_ACCIDENT_DASHBOARD.png)
 
 
 ---
