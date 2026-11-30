@@ -156,9 +156,9 @@ Accident occurrence on:
 
 ## Author
 
-**Nikhil**
+**Nikhil kumar**
 
-Aspiring Data Engineering | Data Science Enthusiast
+Aspiring Data Analyst | Python | SQL | Tableau | Power BI
 
 
 ---
